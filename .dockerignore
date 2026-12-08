@@ -1,0 +1,6 @@
+.git
+.idea
+.opencode
+target
+*.iml
+.env*
